@@ -1,5 +1,7 @@
 # SynapsÉTS
 
+[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=synapsets-shared&showAppName=true)](https://argocd.etsmtl.club/applications/synapsets-shared)
+
 Site web du club SynapsÉTS utilisant le thème [Cohub Hugo](https://github.com/StaticMania/hugo-cohub#cohub-hugo) et [AIR](https://github.com/syui/hugo-theme-air).
 
 
