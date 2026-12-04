@@ -1,6 +1,6 @@
 # SynapsÉTS
 
-[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=synapsets-shared&showAppName=true)](https://argocd.etsmtl.club/applications/synapsets-shared)
+[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=synapsets-shared&showAppName=true)](https://argocd.etsmtl.club/applications/synapsets-shared) [![Gatus status](https://status.cedille.club/api/v1/endpoints/production_synapsets-etsmtl-ca/health/badge.svg)](https://status.cedille.club/)
 
 Site web du club SynapsÉTS utilisant le thème [Cohub Hugo](https://github.com/StaticMania/hugo-cohub#cohub-hugo) et [AIR](https://github.com/syui/hugo-theme-air).
 
