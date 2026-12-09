@@ -1,4 +1,4 @@
-FROM floryn90/hugo:0.171.0-ext AS build
+FROM floryn90/hugo:0.172.0-ext AS build
 
 WORKDIR /src
 
